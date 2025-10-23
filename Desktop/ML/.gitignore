@@ -1,0 +1,58 @@
+# --- Environment folders (do not push) ---
+# Local Conda prefix environment created in this project
+/.conda/
+
+# Virtual environments (general)
+/.venv/
+/venv/
+/env/
+
+# --- Jupyter / Notebooks ---
+# Auto-saved checkpoints
+/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# --- Editor / IDE ---
+# VS Code local settings (often machine-specific paths)
+/.vscode/
+# JetBrains, Visual Studio (if ever used)
+/.idea/
+/.vs/
+
+# --- Python build and cache artifacts ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.egg
+/build/
+/dist/
+/pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.coverage
+*.coverage
+/htmlcov/
+
+# --- OS junk files (Windows/macOS) ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Env/config files that can contain secrets ---
+.env
+.env.*
+*.env
+*.env.*
+.python-version
+
+# --- Optional: common local data dirs (uncomment if you add them) ---
+# /data/
+# /datasets/
+# !data/*.md
+# !datasets/*.md
+
